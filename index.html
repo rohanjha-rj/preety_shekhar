@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Official website of Preety Shekhar, dedicated politician and public servant. Track development projects, submit grievances, and stay updated with constituency news.">
+    <title>Preety Shekhar | Official Website | Leader & Public Servant</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">P</span>reety <span class="logo-accent-alt">S</span>hekhar
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#vision" class="nav-link">Vision</a></li>
+                    <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                    <li><a href="#constituency" class="nav-link">Constituency</a></li>
+                    <li><a href="#news-events" class="nav-link">News & Events</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#portal" class="nav-link portal-btn"><i class="fa-solid fa-headset"></i> Public Portal</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle High Contrast Mode">
+                    <i class="fa-solid fa-circle-half-stroke"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Open menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-badge"><i class="fa-solid fa-star gold-text"></i> Serving Gopalpur Constituency</span>
+                <h1 class="hero-title">
+                    Empowering People,<br>
+                    <span class="saffron-gradient-text">Driving Progress</span>
+                </h1>
+                <p class="hero-tagline">
+                    Dedicated to transparency, sustainable development, and the upliftment of every citizen. Together, let's build a brighter, more inclusive tomorrow.
+                </p>
+                <div class="hero-meta">
+                    <div class="leader-designation">
+                        <span class="designation-title">Preety Shekhar</span>
+                        <span class="designation-sub">Member of Legislative Assembly (MLA)</span>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#about" class="btn btn-primary">Know More <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#contact" class="btn btn-secondary">Contact Office <i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+            
+            <div class="hero-image-wrapper">
+                <div class="hero-image-backdrop"></div>
+                <div class="hero-image-circle"></div>
+                <div class="hero-image-frame">
+                    <img src="assets/preety_shekhar_portrait.png" alt="Preety Shekhar Portrait" class="hero-img">
+                </div>
+                <div class="floating-badge badge-1">
+                    <i class="fa-solid fa-users"></i>
+                    <div>
+                        <h4>80k+</h4>
+                        <p>Lives Impacted</p>
+                    </div>
+                </div>
+                <div class="floating-badge badge-2">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <div>
+                        <h4>100%</h4>
+                        <p>Dedication</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-heading">Know Your Leader</span>
+                <h2 class="section-title text-navy">About Preety Shekhar</h2>
+                <div class="heading-border saffron-bg"></div>
+            </div>
+
+            <div class="about-layout">
+                <div class="about-image">
+                    <img src="assets/constituent_interaction.png" alt="Preety Shekhar interacting with constituents" class="about-img">
+                    <div class="quote-card">
+                        <i class="fa-solid fa-quote-left quote-icon"></i>
+                        <p class="quote-text">Leadership is not about power; it is about serving the last person in the queue with absolute integrity.</p>
+                        <span class="quote-author">- Preety Shekhar</span>
+                    </div>
+                </div>
+
+                <div class="about-content-wrapper">
+                    <!-- Tab Headers -->
+                    <div class="about-tabs">
+                        <button class="about-tab active" data-tab="introduction">Introduction</button>
+                        <button class="about-tab" data-tab="journey">Political Journey</button>
+                        <button class="about-tab" data-tab="education">Education</button>
+                        <button class="about-tab" data-tab="values">Values & Ideology</button>
+                    </div>
+
+                    <!-- Tab Contents -->
+                    <div class="about-tab-contents">
+                        <div class="tab-pane active" id="introduction">
+                            <h3>A Voice for the People</h3>
+                            <p>Preety Shekhar is a dynamic, compassionate, and results-driven leader who has spent over a decade working at the grassroots level to bring sustainable development, transparency, and social justice to Gopalpur. As a member of the Legislative Assembly, she has been a tireless advocate for infrastructure reform, high-quality public education, accessible healthcare, and economic self-reliance.</p>
+                            <p>Born and raised in the heart of Bihar, she has an intimate understanding of the struggles and aspirations of rural and semi-urban communities. Her work is guided by the philosophy of inclusive development, ensuring that no section of society is left behind.</p>
+                        </div>
+                        
+                        <div class="tab-pane" id="journey">
+                            <h3>A Journey of Dedicated Service</h3>
+                            <ul class="timeline-list">
+                                <li>
+                                    <span class="timeline-year">2014</span>
+                                    <div class="timeline-info">
+                                        <h4>Grassroots Organizer</h4>
+                                        <p>Began social service and community organizing, focusing on rural women's literacy and self-help groups (SHGs).</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <span class="timeline-year">2018</span>
+                                    <div class="timeline-info">
+                                        <h4>District Council Representative</h4>
+                                        <p>Elected to the District Council, pioneering clean water projects and school infrastructure audits across 25 villages.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <span class="timeline-year">2021 - Present</span>
+                                    <div class="timeline-info">
+                                        <h4>Member of Legislative Assembly</h4>
+                                        <p>Elected with an overwhelming majority. Leading structural reforms, digital governance, and comprehensive development in Gopalpur.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="tab-pane" id="education">
+                            <h3>Educational Background</h3>
+                            <p>Preety Shekhar believes that education is the ultimate foundation for progress. Her academic background shapes her analytical approach to policy making and development:</p>
+                            <div class="education-grid">
+                                <div class="edu-card">
+                                    <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                                    <div class="edu-details">
+                                        <h4>Master of Arts in Public Administration</h4>
+                                        <p>Patna University • Specialization in Rural Development and Public Policy</p>
+                                    </div>
+                                </div>
+                                <div class="edu-card">
+                                    <div class="edu-icon"><i class="fa-solid fa-university"></i></div>
+                                    <div class="edu-details">
+                                        <h4>Bachelor of Science (Honours)</h4>
+                                        <p>Magadh University • Completed with First Class distinctions</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab-pane" id="values">
+                            <h3>Key Values & Ideology</h3>
+                            <p>Her work and choices are governed by four pillars of leadership:</p>
+                            <div class="values-grid">
+                                <div class="value-item">
+                                    <i class="fa-solid fa-eye-slash value-icon"></i>
+                                    <h4>Zero Corruption</h4>
+                                    <p>Strict transparency in fund allocation and execution.</p>
+                                </div>
+                                <div class="value-item">
+                                    <i class="fa-solid fa-handshake-angle value-icon"></i>
+                                    <h4>Inclusivity</h4>
+                                    <p>Empowering marginalized groups, women, and minorities.</p>
+                                </div>
+                                <div class="value-item">
+                                    <i class="fa-solid fa-bolt value-icon"></i>
+                                    <h4>Youth Empowerment</h4>
+                                    <p>Fostering entrepreneurship, job creation, and modern skills.</p>
+                                </div>
+                                <div class="value-item">
+                                    <i class="fa-solid fa-seedling value-icon"></i>
+                                    <h4>Sustainability</h4>
+                                    <p>Eco-friendly infrastructure, solar power, and clean water.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements-section section-padding navy-bg">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-heading white-text">Tangible Progress</span>
+                <h2 class="section-title white-text">Development Works & Achievements</h2>
+                <div class="heading-border saffron-bg"></div>
+            </div>
+
+            <!-- Stat Counters -->
+            <div class="stats-grid">
+                <div class="stat-card" data-target="150">
+                    <div class="stat-icon"><i class="fa-solid fa-road gold-text"></i></div>
+                    <div class="stat-number">0+</div>
+                    <div class="stat-label">Kilometers of Roads Built</div>
+                </div>
+                <div class="stat-card" data-target="45">
+                    <div class="stat-icon"><i class="fa-solid fa-school gold-text"></i></div>
+                    <div class="stat-number">0+</div>
+                    <div class="stat-label">Schools Renovated & Upgraded</div>
+                </div>
+                <div class="stat-card" data-target="80000">
+                    <div class="stat-icon"><i class="fa-solid fa-heart-pulse gold-text"></i></div>
+                    <div class="stat-number">0+</div>
+                    <div class="stat-label">Beneficiaries Served (Health Camps)</div>
+                </div>
+                <div class="stat-card" data-target="25">
+                    <div class="stat-icon"><i class="fa-solid fa-faucet-drip gold-text"></i></div>
+                    <div class="stat-number">0+</div>
+                    <div class="stat-label">Clean Water Plants Installed</div>
+                </div>
+            </div>
+
+            <!-- Awards and Recognitions -->
+            <div class="awards-wrapper">
+                <h3 class="awards-title white-text text-center"><i class="fa-solid fa-award gold-text"></i> Key Recognitions & Major Initiatives</h3>
+                <div class="awards-grid">
+                    <div class="award-card">
+                        <span class="award-year saffron-text">2025</span>
+                        <h4>Outstanding Public Service Award</h4>
+                        <p>Awarded by the Citizens Forum for transparency and execution speed in local development projects.</p>
+                    </div>
+                    <div class="award-card">
+                        <span class="award-year saffron-text">2024</span>
+                        <h4>Women Empowerment Catalyst Award</h4>
+                        <p>Recognized for organizing 500+ Self-Help Groups, training over 10,000 rural women in handicrafts and textiles.</p>
+                    </div>
+                    <div class="award-card">
+                        <span class="award-year saffron-text">2023</span>
+                        <h4>Digital Constituency Initiative</h4>
+                        <p>Pioneered the 'Digital Panchayat' project linking 32 Gram Panchayats with high-speed fiber internet and e-services.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Mission Section -->
+    <section id="vision" class="vision-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-heading">Path to Tomorrow</span>
+                <h2 class="section-title text-navy">Vision & Key Focus Areas</h2>
+                <div class="heading-border saffron-bg"></div>
+            </div>
+
+            <p class="vision-lead text-center">
+                "Our mission is to convert Gopalpur into a model constituency where every village has clean water, every child is in a digital school, and every woman has economic agency."
+            </p>
+
+            <div class="vision-grid">
+                <!-- Education -->
+                <div class="vision-card">
+                    <div class="vision-card-bg saffron-bg"></div>
+                    <div class="vision-icon"><i class="fa-solid fa-book-open"></i></div>
+                    <h3>Quality Education</h3>
+                    <p>Transitioning government schools into smart digital campuses, introducing English labs, and offering merit-based scholarships for higher education.</p>
+                    <ul class="vision-list">
+                        <li><i class="fa-solid fa-check green-text"></i> Digital Smart Classrooms</li>
+                        <li><i class="fa-solid fa-check green-text"></i> Vocational Training Labs</li>
+                        <li><i class="fa-solid fa-check green-text"></i> Free Books & Stationery Kits</li>
+                    </ul>
+                </div>
+                
+                <!-- Healthcare -->
+                <div class="vision-card">
+                    <div class="vision-card-bg navy-bg"></div>
+                    <div class="vision-icon"><i class="fa-solid fa-stethoscope"></i></div>
+                    <h3>Accessible Healthcare</h3>
+                    <p>Upgrading primary health sub-centers, operating weekly mobile medical clinics in remote zones, and providing subsidized diagnostic labs.</p>
+                    <ul class="vision-list">
+                        <li><i class="fa-solid fa-check green-text"></i> 24/7 Maternity Facilities</li>
+                        <li><i class="fa-solid fa-check green-text"></i> Mobile Health Vans</li>
+                        <li><i class="fa-solid fa-check green-text"></i> Generic Medicine Hubs</li>
+                    </ul>
+                </div>
+
+                <!-- Employment -->
+                <div class="vision-card">
+                    <div class="vision-card-bg saffron-bg"></div>
+                    <div class="vision-icon"><i class="fa-solid fa-briefcase"></i></div>
+                    <h3>Youth Employment</h3>
+                    <p>Setting up Youth Incubation Centers, conducting district job fairs, and hosting coding and vocational bootcamps to prepare youth for modern careers.</p>
+                    <ul class="vision-list">
+                        <li><i class="fa-solid fa-check green-text"></i> Skill Incubation Hubs</li>
+                        <li><i class="fa-solid fa-check green-text"></i> Startup Micro-grants</li>
+                        <li><i class="fa-solid fa-check green-text"></i> Annual Mega Job Fairs</li>
+                    </ul>
+                </div>
+
+                <!-- Infrastructure -->
+                <div class="vision-card">
+                    <div class="vision-card-bg navy-bg"></div>
+                    <div class="vision-icon"><i class="fa-solid fa-bridge"></i></div>
+                    <h3>Modern Infrastructure</h3>
+                    <p>Constructing all-weather connecting links, installing solar-powered streetlights in villages, and establishing a secondary power sub-station.</p>
+                    <ul class="vision-list">
+                        <li><i class="fa-solid fa-check green-text"></i> Solar Streetlights</li>
+                        <li><i class="fa-solid fa-check green-text"></i> Safe Water Pipelines</li>
+                        <li><i class="fa-solid fa-check green-text"></i> Rural Connect Paved Roads</li>
+                    </ul>
+                </div>
+
+                <!-- Women Empowerment -->
+                <div class="vision-card">
+                    <div class="vision-card-bg saffron-bg"></div>
+                    <div class="vision-icon"><i class="fa-solid fa-hands-holding-child"></i></div>
+                    <h3>Women Empowerment</h3>
+                    <p>Establishing digital training centers for women, setting up self-employment clusters, and deploying local safety helpline vans.</p>
+                    <ul class="vision-list">
+                        <li><i class="fa-solid fa-check green-text"></i> Micro-finance Assistance</li>
+                        <li><i class="fa-solid fa-check green-text"></i> Safety Helpline Apps</li>
+                        <li><i class="fa-solid fa-check green-text"></i> Sewing & Craft Centers</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Constituency Section -->
+    <section id="constituency" class="constituency-section section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-heading">Our Region</span>
+                <h2 class="section-title text-navy">Gopalpur Constituency Profile</h2>
+                <div class="heading-border saffron-bg"></div>
+            </div>
+
+            <div class="constituency-layout">
+                <!-- Info Panel -->
+                <div class="constituency-info">
+                    <h3>Gopalpur Assembly Segment</h3>
+                    <p>A region of rich cultural heritage, agriculture, and rising small-scale industries. Gopalpur has undergone rapid transformation under the leadership of Preety Shekhar.</p>
+                    
+                    <div class="constituency-stats">
+                        <div class="c-stat">
+                            <span class="c-val">2.8 Lakhs</span>
+                            <span class="c-lbl">Total Population</span>
+                        </div>
+                        <div class="c-stat">
+                            <span class="c-val">68</span>
+                            <span class="c-lbl">Gram Panchayats</span>
+                        </div>
+                        <div class="c-stat">
+                            <span class="c-val">78.4%</span>
+                            <span class="c-lbl">Literacy Rate</span>
+                        </div>
+                    </div>
+
+                    <div class="locations-list">
+                        <h4>Important Locations & Hubs</h4>
+                        <ul>
+                            <li><i class="fa-solid fa-circle-dot saffron-text"></i> **Gopalpur City Market Hub** - Main commercial center.</li>
+                            <li><i class="fa-solid fa-circle-dot saffron-text"></i> **Kosi River Embankment Zone** - Critical agriculture corridor.</li>
+                            <li><i class="fa-solid fa-circle-dot saffron-text"></i> **Assembly Education Zone** - Hosts the new ITI and Degree College.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Interactive SVG Map -->
+                <div class="constituency-map-wrapper">
+                    <h4 class="text-center">Interactive Sector Map <span class="map-hint">(Click sectors to see projects)</span></h4>
+                    
+                    <div class="svg-map-container">
+                        <svg viewBox="0 0 400 400" id="constituencyMap">
+                            <!-- Sector North -->
+                            <path d="M 50,50 L 350,50 L 300,180 L 100,180 Z" class="map-sector" data-sector="north" fill="#0F2D52" opacity="0.85" stroke="#FFFFFF" stroke-width="3"/>
+                            <text x="200" y="110" fill="#ffffff" font-weight="bold" font-family="Outfit" font-size="14" text-anchor="middle" pointer-events="none">Sector North</text>
+
+                            <!-- Sector Central -->
+                            <polygon points="100,180 300,180 250,280 150,280" class="map-sector" data-sector="central" fill="#FF9933" opacity="0.85" stroke="#FFFFFF" stroke-width="3"/>
+                            <text x="200" y="230" fill="#ffffff" font-weight="bold" font-family="Outfit" font-size="14" text-anchor="middle" pointer-events="none">Central Zone</text>
+
+                            <!-- Sector South -->
+                            <polygon points="150,280 250,280 300,370 100,370" class="map-sector" data-sector="south" fill="#0F2D52" opacity="0.85" stroke="#FFFFFF" stroke-width="3"/>
+                            <text x="200" y="330" fill="#ffffff" font-weight="bold" font-family="Outfit" font-size="14" text-anchor="middle" pointer-events="none">Sector South</text>
+                            
+                            <!-- Sector West -->
+                            <polygon points="50,50 100,180 150,280 100,370 10,210" class="map-sector" data-sector="west" fill="#138808" opacity="0.85" stroke="#FFFFFF" stroke-width="3"/>
+                            <text x="65" y="210" fill="#ffffff" font-weight="bold" font-family="Outfit" font-size="14" text-anchor="middle" pointer-events="none" transform="rotate(-90 65 210)">West Zone</text>
+
+                            <!-- Sector East -->
+                            <polygon points="350,50 390,210 300,370 250,280 300,180" class="map-sector" data-sector="east" fill="#D4A017" opacity="0.85" stroke="#FFFFFF" stroke-width="3"/>
+                            <text x="335" y="210" fill="#ffffff" font-weight="bold" font-family="Outfit" font-size="14" text-anchor="middle" pointer-events="none" transform="rotate(90 335 210)">East Zone</text>
+                        </svg>
+                    </div>
+
+                    <div class="map-details-card" id="mapDetailsCard">
+                        <h4 id="sectorTitle">Select a sector above</h4>
+                        <p id="sectorDesc">Click any zone of the constituency map to load recent development highlights, completed projects, and future plans.</p>
+                        <div class="sector-highlights-grid" id="sectorHighlights"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News & Events Section -->
+    <section id="news-events" class="news-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-heading">Stay Informed</span>
+                <h2 class="section-title text-navy">Latest Updates & Events Calendar</h2>
+                <div class="heading-border saffron-bg"></div>
+            </div>
+
+            <div class="news-events-layout">
+                <!-- News Feed -->
+                <div class="news-feed-wrapper">
+                    <h3><i class="fa-regular fa-newspaper saffron-text"></i> Press Releases & Media Coverage</h3>
+                    <div class="news-grid">
+                        <article class="news-card">
+                            <div class="news-image">
+                                <img src="assets/infrastructure.png" alt="Inauguration Ceremony">
+                                <span class="news-tag saffron-bg">Announcement</span>
+                            </div>
+                            <div class="news-content">
+                                <span class="news-date"><i class="fa-regular fa-calendar"></i> June 15, 2026</span>
+                                <h4>Inauguration of Gopalpur Model Digital High School</h4>
+                                <p>Preety Shekhar inaugurated the new digital block featuring modern computer labs, high-speed internet, and smartboards for 800+ students.</p>
+                                <a href="#news-events" class="read-more">Read Full Story <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </article>
+
+                        <article class="news-card">
+                            <div class="news-image">
+                                <img src="assets/constituent_interaction.png" alt="Health camp in rural area">
+                                <span class="news-tag navy-bg">Health</span>
+                            </div>
+                            <div class="news-content">
+                                <span class="news-date"><i class="fa-regular fa-calendar"></i> June 10, 2026</span>
+                                <h4>Mega Citizens Health Camp Serves Over 1,200</h4>
+                                <p>A collaboration with State Heart Hospital provided free cardiology, general health checkups, and free medicines to villagers.</p>
+                                <a href="#news-events" class="read-more">Read Full Story <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Interactive Calendar -->
+                <div class="calendar-wrapper">
+                    <h3><i class="fa-regular fa-calendar-check saffron-text"></i> Events Calendar</h3>
+                    
+                    <div class="calendar-card">
+                        <div class="calendar-header">
+                            <button id="prevMonth" aria-label="Previous Month"><i class="fa-solid fa-chevron-left"></i></button>
+                            <h4 id="calendarMonthYear">June 2026</h4>
+                            <button id="nextMonth" aria-label="Next Month"><i class="fa-solid fa-chevron-right"></i></button>
+                        </div>
+                        <div class="calendar-weekdays">
+                            <div>Su</div><div>Mo</div><div>Tu</div><div>We</div><div>Th</div><div>Fr</div><div>Sa</div>
+                        </div>
+                        <div class="calendar-days" id="calendarDays">
+                            <!-- Filled dynamically by JavaScript -->
+                        </div>
+                    </div>
+
+                    <!-- Event Detail Panel -->
+                    <div class="event-detail-box" id="eventDetailBox">
+                        <div class="event-detail-empty">
+                            <i class="fa-solid fa-calendar-day"></i>
+                            <p>Click highlighted dates in the calendar to view event details.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-heading">Moments & Highlights</span>
+                <h2 class="section-title text-navy">Photo & Video Gallery</h2>
+                <div class="heading-border saffron-bg"></div>
+            </div>
+
+            <!-- Gallery Filter Tabs -->
+            <div class="gallery-tabs">
+                <button class="gallery-tab active" data-filter="all">All Media</button>
+                <button class="gallery-tab" data-filter="photos">Photos</button>
+                <button class="gallery-tab" data-filter="videos">Videos</button>
+                <button class="gallery-tab" data-filter="development">Development</button>
+                <button class="gallery-tab" data-filter="public">Public Interaction</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Photo 1 -->
+                <div class="gallery-item photo development" data-src="assets/infrastructure.png" data-type="image">
+                    <img src="assets/infrastructure.png" alt="Paved Highway and school development project">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        <h4>Infrastructure Upgrade</h4>
+                        <p>State highway road connecting eastern villages.</p>
+                    </div>
+                </div>
+
+                <!-- Photo 2 -->
+                <div class="gallery-item photo public" data-src="assets/constituent_interaction.png" data-type="image">
+                    <img src="assets/constituent_interaction.png" alt="Public Sabha meeting and interactions">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        <h4>Gram Panchayat Meeting</h4>
+                        <p>Discussing local water solutions directly with villagers.</p>
+                    </div>
+                </div>
+
+                <!-- Photo 3 -->
+                <div class="gallery-item photo public" data-src="assets/preety_shekhar_portrait.png" data-type="image">
+                    <img src="assets/preety_shekhar_portrait.png" alt="Preety Shekhar Portrait shot">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        <h4>Official Portrait</h4>
+                        <p>Preety Shekhar, MLA representing Gopalpur Constituency.</p>
+                    </div>
+                </div>
+
+                <!-- Video 1 (Mock Video representation) -->
+                <div class="gallery-item video development" data-src="https://www.youtube.com/embed/dQw4w9WgXcQ" data-type="video">
+                    <div class="video-thumbnail-container">
+                        <img src="assets/infrastructure.png" alt="Video cover - road construction showcase">
+                        <div class="play-btn-circle"><i class="fa-solid fa-play"></i></div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-circle-play"></i>
+                        <h4>Video: Road Projects Showcase</h4>
+                        <p>Summary of roads, bypass bridges, and paved networks built.</p>
+                    </div>
+                </div>
+
+                <!-- Video 2 (Mock Video representation) -->
+                <div class="gallery-item video public" data-src="https://www.youtube.com/embed/dQw4w9WgXcQ" data-type="video">
+                    <div class="video-thumbnail-container">
+                        <img src="assets/constituent_interaction.png" alt="Video cover - Speeches & Public meetings">
+                        <div class="play-btn-circle"><i class="fa-solid fa-play"></i></div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-circle-play"></i>
+                        <h4>Video: Legislative Assembly Address</h4>
+                        <p>Highlight of Preety Shekhar raising farmer fertilizer issues.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Public Grievance & Feedback Portal -->
+    <section id="portal" class="portal-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-heading">Citizen Services</span>
+                <h2 class="section-title text-navy">Public Grievance Portal & जन संवाद</h2>
+                <div class="heading-border saffron-bg"></div>
+            </div>
+
+            <div class="portal-grid">
+                <!-- Grievance Portal -->
+                <div class="portal-card grievance-card">
+                    <h3><i class="fa-solid fa-bullhorn saffron-text"></i> Register a Public Grievance</h3>
+                    <p class="portal-desc">Submit your complaints or administrative requests directly to MLA Preety Shekhar's office. Every grievance is logged, categorized, and forwarded to relevant departments.</p>
+                    
+                    <form id="grievanceForm" class="portal-form">
+                        <div class="form-row-2">
+                            <div class="form-group">
+                                <label for="gName">Full Name <span class="required">*</span></label>
+                                <input type="text" id="gName" required placeholder="E.g., Ramesh Kumar">
+                            </div>
+                            <div class="form-group">
+                                <label for="gPhone">Phone Number <span class="required">*</span></label>
+                                <input type="tel" id="gPhone" required placeholder="10-digit mobile number">
+                            </div>
+                        </div>
+
+                        <div class="form-row-2">
+                            <div class="form-group">
+                                <label for="gCategory">Department/Category <span class="required">*</span></label>
+                                <select id="gCategory" required>
+                                    <option value="" disabled selected>Select Department</option>
+                                    <option value="Roads & Transport">Roads & Transport</option>
+                                    <option value="Water & Sanitation">Water & Sanitation</option>
+                                    <option value="Education & Schools">Education & Schools</option>
+                                    <option value="Healthcare Services">Healthcare Services</option>
+                                    <option value="Electricity Supply">Electricity Supply</option>
+                                    <option value="Agriculture & Irrigation">Agriculture & Irrigation</option>
+                                    <option value="General Administration">General Administration</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="gFile">Supporting Document (PDF/JPG)</label>
+                                <div class="file-upload-wrapper">
+                                    <input type="file" id="gFile" accept=".pdf,.jpg,.jpeg,.png">
+                                    <span class="file-upload-btn"><i class="fa-solid fa-cloud-arrow-up"></i> Upload</span>
+                                    <span class="file-name" id="fileNameDisplay">No file selected</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="gDesc">Detailed Complaint Description <span class="required">*</span></label>
+                            <textarea id="gDesc" rows="4" required placeholder="Explain your grievance in detail (minimum 20 characters)..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">Submit Grievance <i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+
+                    <!-- Success Popup/Status (Hidden initially) -->
+                    <div id="grievanceSuccess" class="form-feedback-card hidden success">
+                        <i class="fa-regular fa-circle-check"></i>
+                        <div>
+                            <h4>Grievance Logged Successfully!</h4>
+                            <p>Save this Grievance Reference ID to track status: <strong id="generatedGrievanceId" class="saffron-text">PS-GRV-2026-9284</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Grievance Tracker -->
+                <div class="portal-card tracker-card">
+                    <h3><i class="fa-solid fa-circle-nodes navy-text"></i> Grievance Status Tracker</h3>
+                    <p class="portal-desc">Enter your reference number to track the real-time resolution status of your grievance.</p>
+                    
+                    <div class="tracker-input-wrapper">
+                        <input type="text" id="trackIdInput" placeholder="E.g., PS-GRV-1001">
+                        <button id="trackBtn" class="btn btn-navy"><i class="fa-solid fa-magnifying-glass"></i> Track</button>
+                    </div>
+
+                    <!-- Tracker Result Display -->
+                    <div class="tracker-result-panel" id="trackerResultPanel">
+                        <div class="tracker-empty-state">
+                            <i class="fa-solid fa-magnifying-glass-chart"></i>
+                            <p>Type a Grievance ID above to track. Try using the mock keys: <br><strong class="navy-text">PS-GRV-1001</strong> (Resolved) or <strong class="navy-text">PS-GRV-1002</strong> (Action Initiated).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Public Feedback (जन संवाद) -->
+            <div class="jan-samvad-container">
+                <div class="jan-samvad-header">
+                    <h3><i class="fa-solid fa-users-chatter saffron-text"></i> जन संवाद (Public Survey & Feedback Board)</h3>
+                    <p>Have ideas for constituency development? Share suggestions or vote in our current active development poll.</p>
+                </div>
+
+                <div class="jan-samvad-grid">
+                    <!-- Survey Poll -->
+                    <div class="poll-box">
+                        <h4>Constituency Survey Poll</h4>
+                        <p id="pollQuestion">Which development area should receive highest funding in the upcoming quarterly budget?</p>
+                        
+                        <div class="poll-options" id="pollOptions">
+                            <button class="poll-opt-btn" data-option="education">
+                                <span class="opt-text">Smart Classrooms & ITIs</span>
+                                <span class="opt-bar"></span>
+                                <span class="opt-pct">28%</span>
+                            </button>
+                            <button class="poll-opt-btn" data-option="health">
+                                <span class="opt-text">Sub-center Upgrades & Mobile Vans</span>
+                                <span class="opt-bar"></span>
+                                <span class="opt-pct">35%</span>
+                            </button>
+                            <button class="poll-opt-btn" data-option="roads">
+                                <span class="opt-text">Connecting Link Paved Roads</span>
+                                <span class="opt-bar"></span>
+                                <span class="opt-pct">22%</span>
+                            </button>
+                            <button class="poll-opt-btn" data-option="water">
+                                <span class="opt-text">Solar Tube-wells & Filtration Plants</span>
+                                <span class="opt-bar"></span>
+                                <span class="opt-pct">15%</span>
+                            </button>
+                        </div>
+                        <p class="poll-total" id="pollTotalVotes">Total Votes: 1,842 • Updates in real-time</p>
+                    </div>
+
+                    <!-- Suggestion Bulletin Board -->
+                    <div class="suggestions-box">
+                        <h4>Community Suggestion Wall</h4>
+                        
+                        <div class="suggestion-wall" id="suggestionWall">
+                            <!-- Prepopulated suggestions -->
+                            <div class="suggestion-card">
+                                <p class="s-text">"We need solar streetlights installed along the bypass road leading to the Girls Degree College. It gets very dark after 6 PM."</p>
+                                <span class="s-meta">By Ramesh K. • 2 hours ago</span>
+                            </div>
+                            <div class="suggestion-card">
+                                <p class="s-text">"A weekly skill center or computer course for rural women in Sector West would help local cottage business owners."</p>
+                                <span class="s-meta">By Sunita Devi • 1 day ago</span>
+                            </div>
+                        </div>
+
+                        <form id="suggestionForm" class="suggestion-input-form">
+                            <input type="text" id="sUser" required placeholder="Your Name" class="s-name-input">
+                            <div class="suggestion-text-row">
+                                <input type="text" id="sText" required placeholder="Write your suggestion for Gopalpur..." class="s-text-input">
+                                <button type="submit" class="s-submit-btn"><i class="fa-solid fa-paper-plane"></i></button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media Hub -->
+    <section class="social-hub section-padding navy-bg">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-heading white-text">Digital Connectivity</span>
+                <h2 class="section-title white-text">Social Media Feed</h2>
+                <div class="heading-border saffron-bg"></div>
+            </div>
+
+            <div class="social-feed-grid">
+                <!-- Facebook Card -->
+                <div class="social-card facebook">
+                    <div class="social-card-header">
+                        <i class="fa-brands fa-facebook social-icon"></i>
+                        <div>
+                            <h4>Preety Shekhar MLA</h4>
+                            <span>Facebook Page • 4 hours ago</span>
+                        </div>
+                    </div>
+                    <p class="social-text">Extremely proud to inaugurate the Gopalpur Model Digital High School today. Digital tools will help our local youth compete at national levels. Thank you citizens of Gopalpur!</p>
+                    <div class="social-img-mock">
+                        <img src="assets/infrastructure.png" alt="Inauguration image">
+                    </div>
+                    <div class="social-footer">
+                        <span><i class="fa-regular fa-thumbs-up"></i> 1.2K Likes</span>
+                        <span><i class="fa-regular fa-comment"></i> 340 Comments</span>
+                        <a href="https://facebook.com" target="_blank" rel="noopener" class="social-link-btn">View Page <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <!-- Twitter Card -->
+                <div class="social-card twitter">
+                    <div class="social-card-header">
+                        <i class="fa-brands fa-twitter social-icon"></i>
+                        <div>
+                            <h4>@PreetyShekharMLA</h4>
+                            <span>Twitter (X) • 1 day ago</span>
+                        </div>
+                    </div>
+                    <p class="social-text">Organized a comprehensive review meeting with engineers and Panchayat leaders for solar-grid deployment. Our target is complete solar street illumination in Sector North & East by September. #DigitalConstituency #ModelGopalpur</p>
+                    <div class="social-footer">
+                        <span><i class="fa-regular fa-heart"></i> 856 Likes</span>
+                        <span><i class="fa-solid fa-retweet"></i> 124 Retweets</span>
+                        <a href="https://twitter.com" target="_blank" rel="noopener" class="social-link-btn">View Post <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <!-- Instagram Card -->
+                <div class="social-card instagram">
+                    <div class="social-card-header">
+                        <i class="fa-brands fa-instagram social-icon"></i>
+                        <div>
+                            <h4>preety.shekhar.mla</h4>
+                            <span>Instagram • 2 days ago</span>
+                        </div>
+                    </div>
+                    <div class="social-img-mock insta-layout">
+                        <img src="assets/constituent_interaction.png" alt="Interaction image">
+                    </div>
+                    <p class="social-text"><strong>preety.shekhar.mla</strong> Spent my morning listening to mothers and local health workers in West Zone. Their feedback guides our upcoming maternity healthcare sub-center projects.</p>
+                    <div class="social-footer">
+                        <span><i class="fa-regular fa-heart"></i> 2.4K Likes</span>
+                        <span><i class="fa-regular fa-comment"></i> 198 Comments</span>
+                        <a href="https://instagram.com" target="_blank" rel="noopener" class="social-link-btn">View Profile <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-heading">Get In Touch</span>
+                <h2 class="section-title text-navy">Contact MLA Office</h2>
+                <div class="heading-border saffron-bg"></div>
+            </div>
+
+            <div class="contact-layout">
+                <!-- Contact Info cards -->
+                <div class="contact-info-panel">
+                    <h3>Office Contact Details</h3>
+                    <p>For urgent constituency issues, meeting appointments, or administrative inquiries, please contact our helpline or visit during public hours.</p>
+
+                    <div class="contact-channels">
+                        <div class="channel-card">
+                            <i class="fa-solid fa-map-location-dot channel-icon"></i>
+                            <div>
+                                <h4>Main Constituency Office</h4>
+                                <p>MLA Office Complex, VIP Road, Near Market Chowk, Gopalpur, Bihar - 812001</p>
+                            </div>
+                        </div>
+
+                        <div class="channel-card">
+                            <i class="fa-solid fa-phone-volume channel-icon"></i>
+                            <div>
+                                <h4>Phone & Helpline</h4>
+                                <p>+91 612 2548 932 (Landline)<br>+91 94720 01100 (Citizen Helpline)</p>
+                            </div>
+                        </div>
+
+                        <div class="channel-card">
+                            <i class="fa-solid fa-envelope-open-text channel-icon"></i>
+                            <div>
+                                <h4>Email Correspondence</h4>
+                                <p>office@preetyshekhar.in<br>grievance@preetyshekhar.in</p>
+                            </div>
+                        </div>
+
+                        <div class="channel-card">
+                            <i class="fa-solid fa-clock channel-icon"></i>
+                            <div>
+                                <h4>Public Office Timings</h4>
+                                <p>Tuesday & Thursday: 10:00 AM - 2:00 PM (Public Meetings)<br>Mon, Wed, Fri: 10:00 AM - 5:00 PM (Office Operations)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-panel">
+                    <h3>Send a Direct Message</h3>
+                    
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="cName">Your Name <span class="required">*</span></label>
+                            <input type="text" id="cName" required placeholder="E.g., Rajesh Sharma">
+                        </div>
+
+                        <div class="form-row-2">
+                            <div class="form-group">
+                                <label for="cEmail">Email Address</label>
+                                <input type="email" id="cEmail" placeholder="E.g., rajesh@mail.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="cPhone">Phone Number <span class="required">*</span></label>
+                                <input type="tel" id="cPhone" required placeholder="10-digit number">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cSubject">Subject <span class="required">*</span></label>
+                            <input type="text" id="cSubject" required placeholder="E.g., Invitation for school event, Road clearance query">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cMessage">Message <span class="required">*</span></label>
+                            <textarea id="cMessage" rows="5" required placeholder="Write your message here..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-navy">Send Message <i class="fa-regular fa-paper-plane"></i></button>
+                    </form>
+
+                    <div id="contactSuccess" class="form-feedback-card hidden success">
+                        <i class="fa-regular fa-circle-check"></i>
+                        <div>
+                            <h4>Message Sent!</h4>
+                            <p>Thank you for reaching out. The office will respond to your inquiry via phone or email shortly.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="footer-logo">Preety Shekhar</a>
+                <p>Dedicated leader serving the citizens of Gopalpur constituency with integrity, transparency, and progress.</p>
+                <div class="footer-social-links">
+                    <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter (X)"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links-col">
+                <h4>Quick Navigation</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Leader</a></li>
+                    <li><a href="#vision">Vision & Mission</a></li>
+                    <li><a href="#achievements">Achievements</a></li>
+                    <li><a href="#constituency">Constituency Info</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-col">
+                <h4>Public Resources</h4>
+                <ul>
+                    <li><a href="#portal">Grievance Portal</a></li>
+                    <li><a href="#portal">जन संवाद Polls</a></li>
+                    <li><a href="#news-events">Events Calendar</a></li>
+                    <li><a href="#gallery">Media Gallery</a></li>
+                    <li><a href="#contact">Contact Helpline</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-disclaimer">
+                <p>&copy; 2026 Preety Shekhar MLA Office, Gopalpur. All Rights Reserved.</p>
+                <p class="disclaimer-note">Disclaimer: This is the official constituency portal of MLA Preety Shekhar. Developed for transparent public communication.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Fullscreen Lightbox / Video Modal -->
+    <div class="lightbox-modal" id="lightboxModal" aria-hidden="true" role="dialog">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox"><i class="fa-solid fa-xmark"></i></button>
+        <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="lightbox-next" id="lightboxNext" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImg" class="lightbox-media-element hidden">
+            <div class="lightbox-video-wrapper hidden" id="lightboxVideoWrapper">
+                <iframe src="" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen id="lightboxIframe"></iframe>
+            </div>
+            <div class="lightbox-caption" id="lightboxCaption">Caption text goes here</div>
+        </div>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="app.js"></script>
+</body>
+</html>
